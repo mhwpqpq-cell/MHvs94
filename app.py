@@ -1,3 +1,6 @@
+import static_ffmpeg
+
+static_ffmpeg.add_paths()
 import glob
 import os
 import gradio as gr
